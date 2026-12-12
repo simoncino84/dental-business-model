@@ -3,19 +3,513 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Da Studio a Impresa 2027 | Dental Business Model</title>
-  <style>html,body{margin:0;background:#07192b;color:white;font-family:Arial,sans-serif}body{min-height:100vh;display:grid;place-items:center}.loading{text-align:center}.loading strong{display:block;font-family:Georgia,serif;font-size:30px;font-weight:400}.loading span{display:block;margin-top:12px;color:#9ce8ee;font-size:11px;letter-spacing:.15em;text-transform:uppercase}</style>
+  <meta name="description" content="Mini-corso gratuito in 8 video per titolari di studio dentistico: team, numeri, processi, patient journey e intelligenza artificiale.">
+  <title>Da Studio ad Impresa | Videocorso gratuito per dentisti</title>
+  <meta property="og:image" content="https://mastermind.dentalbusinessmodel.eu/assets/banner-da-studio-ad-impresa.jpg">
   <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4S1ZZgKenw9FSqQzh34puC",debug:true});</script>
+  <script defer src="assets/dbm-meta.js?v=20261014-1" data-dbm-page="videocorso"></script>
+  <style>
+
+:root {
+  --navy: #07192b;
+  --navy-2: #0b243a;
+  --blue: #1d577f;
+  --cyan: #38b5c8;
+  --cyan-soft: #9ce8ee;
+  --paper: #f5f3ed;
+  --white: #ffffff;
+  --ink: #102238;
+  --muted: #637384;
+  --line: rgba(255, 255, 255, 0.14);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input { font: inherit; }
+a { color: inherit; text-decoration: none; }
+main { overflow: hidden; }
+
+
+.site-header {
+  height: 92px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+.brand img { width: 178px; height: auto; display: block; }
+.site-header nav { display: flex; gap: 34px; }
+.site-header nav a {
+  color: #b9c8d6;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color .2s;
+}
+.site-header nav a:hover { color: var(--cyan-soft); }
+.site-header > .button { justify-self: end; }
+.button {
+  border: 0;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 22px;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+.button:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.button svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.button-small { padding: 12px 17px; background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,.35); }
+.button-primary { background: var(--cyan); color: #062137; }
+
+
+
+
+.hero {
+  min-height: 720px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 78px 30px 105px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(360px, .72fr);
+  gap: 72px;
+  align-items: start;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -92px 58% 0 -35vw;
+  background: linear-gradient(105deg, rgba(22, 68, 101, .5), transparent);
+  transform: skewX(-10deg);
+  pointer-events: none;
+}
+.hero::after {
+  content: "";
+  width: 520px; height: 520px;
+  position: absolute; right: -270px; top: 10px;
+  border: 1px solid rgba(56,181,200,.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 75px rgba(56,181,200,.025), 0 0 0 150px rgba(56,181,200,.018);
+  pointer-events: none;
+}
+.hero-glow {
+  position: absolute; width: 420px; height: 420px;
+  left: 32%; top: 0;
+  background: radial-gradient(circle, rgba(56,181,200,.1), transparent 67%);
+  pointer-events: none;
+}
+.hero-copy, .hero-form { position: relative; z-index: 2; }
+.eyebrow {
+  margin: 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--cyan-soft);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+.eyebrow span { width: 28px; height: 1px; background: var(--cyan); }
+.eyebrow.dark { color: var(--blue); }
+h1, h2, h3, p { margin-top: 0; }
+h1 {
+  max-width: 730px;
+  margin-bottom: 27px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(50px, 5.2vw, 78px);
+  line-height: .99;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+h1 em, h2 em { color: var(--cyan); font-weight: 400; }
+.hero-lead {
+  max-width: 610px;
+  margin-bottom: 28px;
+  color: #bdcbd7;
+  font-size: 18px;
+  line-height: 1.65;
+}
+.hero-list { display: grid; gap: 13px; max-width: 610px; }
+.hero-list > div { display: flex; gap: 12px; align-items: flex-start; color: #dbe5ed; font-size: 14px; line-height: 1.5; }
+.check {
+  flex: none;
+  width: 20px; height: 20px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(56,181,200,.55); border-radius: 50%;
+  color: var(--cyan);
+}
+.check svg { width: 12px; fill: none; stroke: currentColor; stroke-width: 2; }
+.signup-form {
+  background: var(--white);
+  color: var(--ink);
+  padding: 34px;
+  border-radius: 8px;
+  box-shadow: 0 28px 80px rgba(0,0,0,.3);
+}
+.form-heading { display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+.form-heading span { color: var(--blue); font-size: 10px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
+.form-heading strong { font-family: Georgia, serif; font-size: 30px; font-weight: 400; }
+.signup-form label:not(.privacy) { display: block; margin-bottom: 15px; }
+.signup-form label > span { display: block; margin-bottom: 7px; font-size: 11px; font-weight: 800; letter-spacing: .05em; }
+.signup-form input[type="text"], .signup-form input[type="email"] {
+  width: 100%; height: 51px;
+  border: 1px solid #d9e0e5; border-radius: 4px;
+  padding: 0 15px; outline: none; color: var(--ink); background: #fbfcfc;
+  transition: border .2s, box-shadow .2s;
+}
+.signup-form input:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(56,181,200,.12); }
+.privacy { display: grid; grid-template-columns: 17px 1fr; gap: 10px; margin: 19px 0; color: #687583; }
+.privacy input { margin: 2px 0 0; accent-color: var(--blue); }
+.privacy span { font-size: 10px !important; line-height: 1.5; font-weight: 500 !important; letter-spacing: 0 !important; }
+.signup-form .button { width: 100%; }
+.form-note { margin: 12px 0 0; color: #7a8792; font-size: 9px; text-align: center; }
+.form-success {
+  min-height: 340px; display: flex; align-items: center; justify-content: center; gap: 16px;
+  background: white; color: var(--ink); padding: 35px; border-radius: 8px;
+}
+.form-success > span { width: 48px; height: 48px; display: grid; place-items: center; background: #dff7f7; color: #0b7a86; border-radius: 50%; font-size: 22px; }
+.form-success strong { font-family: Georgia, serif; font-size: 24px; }
+.form-success p { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.delera-form-shell {
+  width: 100%;
+  min-height: 855px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--white);
+  box-shadow: 0 28px 80px rgba(0,0,0,.3);
+}
+.delera-form-shell iframe {
+  display: block;
+  width: 100%;
+  height: 855px;
+  border: 0;
+  border-radius: 3px;
+}
+.hero-metric {
+  position: absolute; z-index: 3; bottom: 34px;
+  display: flex; align-items: center; gap: 12px; color: #9cb0c2;
+}
+.hero-metric span { font-family: Georgia, serif; font-size: 47px; color: white; }
+.hero-metric p { margin: 0; font-size: 10px; line-height: 1.35; letter-spacing: .08em; text-transform: uppercase; }
+.metric-one { left: 30px; }
+.metric-two { left: 180px; }
+.mobile-cta { display: none; }
+
+.section-light { background: var(--paper); color: var(--ink); }
+.intro-video { padding: 110px max(30px, calc((100vw - 1180px)/2)); display: grid; grid-template-columns: .78fr 1.22fr; gap: 86px; align-items: center; }
+.section-heading h2, .problem h2, .lessons-intro h2, .method h2, .audience h2, .final-cta h2 {
+  font-family: Georgia, serif; font-size: clamp(42px, 4.3vw, 64px); line-height: 1.03; font-weight: 400; letter-spacing: -.035em;
+}
+.section-heading > p:last-child { color: var(--muted); font-size: 16px; line-height: 1.65; }
+.video-shell {
+  aspect-ratio: 16/9; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, #0e2d48, #071828);
+  box-shadow: 0 30px 60px rgba(7,25,43,.2);
+}
+.video-shell iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(56,181,200,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(56,181,200,.1) 1px, transparent 1px); background-size: 52px 52px; mask-image: linear-gradient(135deg, black, transparent); }
+.play-button {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  width: 76px; height: 76px; border-radius: 50%; border: 1px solid rgba(255,255,255,.7);
+  background: rgba(255,255,255,.1); color: white; backdrop-filter: blur(8px); cursor: pointer;
+}
+.play-button span { padding-left: 4px; }
+.video-caption { position: absolute; left: 28px; bottom: 25px; display: flex; flex-direction: column; gap: 5px; }
+.video-caption span { color: var(--cyan-soft); font-size: 9px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.video-caption strong { font-family: Georgia, serif; font-size: 21px; font-weight: 400; }
+
+.problem { max-width: 1180px; margin: 0 auto; padding: 120px 30px; display: grid; grid-template-columns: 1fr .85fr; gap: 90px; }
+.problem-copy { color: #aebfcd; padding-top: 40px; font-size: 15px; line-height: 1.8; }
+.problem-copy .large { color: white; font-family: Georgia, serif; font-size: 22px; line-height: 1.45; }
+.problem-copy strong { color: var(--cyan-soft); }
+.problem blockquote {
+  grid-column: 1 / -1; margin: 25px 0 0; padding: 34px 50px 34px 100px; border: 1px solid rgba(56,181,200,.24);
+  position: relative; font-family: Georgia, serif; font-size: clamp(24px, 2.8vw, 38px); line-height: 1.35;
+}
+.problem blockquote > span { position: absolute; left: 34px; top: 13px; color: var(--cyan); font-size: 80px; line-height: 1; }
+.problem blockquote strong { display: block; color: var(--cyan); font-weight: 400; }
+
+.idea { padding: 120px 30px; }
+.centered { max-width: 790px; margin: 0 auto; text-align: center; }
+.centered .eyebrow { justify-content: center; }
+.contrast-grid { max-width: 920px; margin: 65px auto 0; display: grid; grid-template-columns: 1fr 60px 1fr; align-items: center; }
+.contrast-card { min-height: 330px; padding: 38px; border: 1px solid #d9dee0; }
+.contrast-card.old { background: #ebe9e3; color: #73808b; }
+.contrast-card.new { background: var(--navy); color: white; box-shadow: 0 25px 50px rgba(7,25,43,.2); }
+.card-label { display: block; margin-bottom: 28px; font-size: 9px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); }
+.new .card-label { color: var(--cyan); }
+.contrast-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+.contrast-card li { font-family: Georgia, serif; font-size: 23px; }
+.contrast-card h3 { font-family: Georgia, serif; font-size: 34px; font-weight: 400; }
+.contrast-card p { color: #aebfcd; font-size: 14px; line-height: 1.7; }
+.mini-rule { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--cyan-soft); font-size: 12px; font-weight: 800; }
+.connector { position: relative; z-index: 2; margin: 0 -5px; width: 70px; height: 70px; display: grid; place-items: center; background: var(--cyan); color: var(--navy); border-radius: 50%; }
+.connector svg { width: 27px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+
+.stages { padding: 120px 30px; }
+.stages .section-heading > p:last-child { color: #9fb1c1; max-width: 620px; margin: 0 auto; }
+.stage-grid { max-width: 1180px; margin: 70px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); }
+.stage-grid article { min-height: 355px; padding: 30px; border-right: 1px solid var(--line); position: relative; transition: background .25s, transform .25s; }
+.stage-grid article:last-child { border-right: 0; }
+.stage-grid article:hover, .stage-grid article.featured { background: rgba(56,181,200,.08); }
+.stage-grid article.featured { box-shadow: inset 0 -3px var(--cyan); }
+.stage-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 70px; }
+.stage-number { font-family: Georgia, serif; font-size: 20px; color: var(--cyan); }
+.stage-focus { padding: 6px 9px; border: 1px solid var(--line); color: #94a9ba; font-size: 8px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.stage-grid h3 { font-family: Georgia, serif; font-size: 27px; font-weight: 400; }
+.stage-grid p { color: #9fb0be; font-size: 13px; line-height: 1.7; }
+.stage-line { position: absolute; left: 30px; right: 30px; bottom: 30px; height: 2px; background: rgba(255,255,255,.08); }
+.stage-line span { display: block; width: 24%; height: 100%; background: var(--cyan); }
+.stage-grid article:nth-child(2) .stage-line span { width: 50%; }
+.stage-grid article:nth-child(3) .stage-line span { width: 75%; }
+.stage-grid article:nth-child(4) .stage-line span { width: 100%; }
+.center-cta { text-align: center; margin-top: 48px; }
+.center-cta p { margin: 14px 0 0; color: #8299aa; font-size: 10px; }
+
+.lessons { padding: 120px max(30px, calc((100vw - 1180px)/2)); display: grid; grid-template-columns: .78fr 1.22fr; gap: 90px; }
+.lessons-intro { position: sticky; top: 40px; align-self: start; }
+.lessons-intro > p:last-child { color: var(--muted); max-width: 390px; font-size: 15px; line-height: 1.7; }
+.lesson-list { border-top: 1px solid #cfd6d9; }
+.lesson-list article { display: grid; grid-template-columns: 50px 1fr 30px; gap: 15px; padding: 24px 5px; border-bottom: 1px solid #cfd6d9; align-items: start; }
+.lesson-list > article > span { color: var(--blue); font-family: Georgia, serif; font-size: 17px; }
+.lesson-list h3 { margin-bottom: 5px; font-family: Georgia, serif; font-size: 21px; font-weight: 400; }
+.lesson-list p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+.lesson-arrow { color: var(--cyan); font-size: 21px; text-align: right; }
+
+.method { max-width: 1180px; margin: 0 auto; padding: 120px 30px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; }
+.method-copy > p:not(.eyebrow) { color: #a2b4c3; font-size: 15px; line-height: 1.7; }
+.method-word { display: flex; gap: 8px; margin-top: 42px; }
+.method-word span { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid rgba(56,181,200,.35); color: var(--cyan-soft); font-family: Georgia, serif; }
+.method-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.method-grid article { display: grid; grid-template-columns: 42px 1fr; gap: 15px; padding: 27px 15px 27px 0; border-bottom: 1px solid var(--line); }
+.method-grid article:nth-child(odd) { border-right: 1px solid var(--line); }
+.method-grid article:nth-child(even) { padding-left: 25px; }
+.method-grid article > span { font-family: Georgia, serif; font-size: 31px; color: var(--cyan); }
+.method-grid h3 { margin-bottom: 6px; font-family: Georgia, serif; font-size: 19px; font-weight: 400; }
+.method-grid p { margin: 0; color: #8fa4b5; font-size: 11px; line-height: 1.55; }
+
+.audience { padding: 120px max(30px, calc((100vw - 1100px)/2)); display: grid; grid-template-columns: 1.1fr .9fr; gap: 80px; }
+.section-index { display: block; margin-bottom: 30px; color: var(--blue); font-size: 9px; font-weight: 900; letter-spacing: .18em; }
+.audience ul { list-style: none; padding: 0; margin: 40px 0 0; display: grid; gap: 18px; }
+.audience li { display: flex; gap: 13px; align-items: center; font-size: 14px; }
+.audience .check { color: var(--blue); border-color: rgba(29,87,127,.4); }
+.audience-no { background: var(--navy); color: white; padding: 52px; align-self: center; box-shadow: 0 25px 50px rgba(7,25,43,.2); }
+.audience-no .section-index { color: var(--cyan); }
+.audience-no h3 { font-family: Georgia, serif; font-size: 31px; line-height: 1.2; font-weight: 400; }
+.audience-no p { color: #aabcca; font-size: 13px; line-height: 1.75; }
+
+.guides { max-width: 1120px; margin: 0 auto; padding: 120px 30px; }
+.guide-content { margin-top: 70px; display: grid; grid-template-columns: .95fr 1.05fr; gap: 42px; align-items: stretch; }
+.founders-photo {
+  min-height: 570px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(56,181,200,.19), transparent 42%),
+    linear-gradient(145deg, #123a57, #061625);
+  border: 1px solid rgba(56,181,200,.2);
+}
+.founders-photo::before {
+  content: "";
+  position: absolute;
+  inset: 22px;
+  border: 1px solid rgba(255,255,255,.08);
+  pointer-events: none;
+}
+.founders-photo img { width: 100%; height: auto; display: block; position: relative; z-index: 1; }
+.guide-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.guide-grid article { padding: 42px; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; }
+.role { margin-bottom: 8px; color: var(--cyan); font-size: 8px; font-weight: 900; letter-spacing: .17em; text-transform: uppercase; }
+.guide-grid h3 { font-family: Georgia, serif; font-size: 28px; font-weight: 400; }
+.guide-grid article > p:last-child { margin: 0; color: #9fb1c0; font-size: 12px; line-height: 1.65; }
+.guides-note { max-width: 700px; margin: 36px auto 0; color: #96a9b9; text-align: center; font-size: 13px; line-height: 1.7; }
+
+.final-cta { max-width: 1180px; margin: 0 auto; padding: 110px 30px; display: grid; grid-template-columns: 1fr 420px; gap: 100px; align-items: center; border-top: 1px solid var(--line); }
+.final-copy > p:not(.eyebrow) { max-width: 550px; color: #a6b8c6; font-size: 18px; line-height: 1.65; }
+.final-seal { display: flex; align-items: center; gap: 12px; margin-top: 34px; }
+.final-seal span { font-family: Georgia, serif; color: var(--cyan); font-size: 56px; }
+.final-seal p { margin: 0; color: #b7c5d0; font-size: 10px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; line-height: 1.4; }
+.signup-form.compact { box-shadow: 0 28px 80px rgba(0,0,0,.35); }
+
+.faq { padding: 120px 30px; }
+.faq-list { max-width: 850px; margin: 60px auto 0; border-top: 1px solid #cdd4d7; }
+.faq details { border-bottom: 1px solid #cdd4d7; }
+.faq summary { list-style: none; padding: 24px 0; display: flex; justify-content: space-between; gap: 30px; cursor: pointer; font-family: Georgia, serif; font-size: 19px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary span { color: var(--blue); font-family: Arial, sans-serif; font-size: 23px; transition: transform .2s; }
+.faq details[open] summary span { transform: rotate(45deg); }
+.faq details p { max-width: 700px; padding: 0 0 24px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+footer { max-width: 1180px; margin: 0 auto; padding: 65px 30px; display: grid; grid-template-columns: 1fr 1.2fr 1fr; align-items: end; gap: 30px; }
+footer img { width: 180px; height: auto; object-fit: contain; }
+.footer-message { display: flex; flex-direction: column; gap: 6px; text-align: center; color: #8ea4b5; font-family: Georgia, serif; }
+.footer-message strong { color: var(--cyan-soft); font-size: 20px; font-weight: 400; }
+.footer-meta { text-align: right; color: #7890a2; font-size: 10px; line-height: 1.5; }
+
+@media (max-width: 980px) {
+  .site-header { grid-template-columns: 1fr auto; }
+  .site-header nav { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 45px; padding-top: 55px; }
+  .hero-copy { max-width: 760px; }
+  .hero-form { max-width: 550px; }
+  .hero-metric { display: none; }
+  .intro-video, .lessons, .method, .audience, .final-cta { grid-template-columns: 1fr; }
+  .intro-video { gap: 50px; }
+  .lessons { gap: 50px; }
+  .lessons-intro { position: static; }
+  .problem { gap: 40px; }
+  .stage-grid { grid-template-columns: 1fr 1fr; }
+  .stage-grid article:nth-child(2) { border-right: 0; }
+  .stage-grid article:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .guide-content { grid-template-columns: 1fr; }
+  .founders-photo { min-height: 0; max-width: 640px; margin: 0 auto; }
+  .guide-grid { grid-template-columns: 1fr 1fr; }
+  .final-cta { gap: 45px; }
+  .final-cta .delera-form-shell { max-width: 520px; }
+}
+
+@media (max-width: 680px) {
+  .topbar { font-size: 8px; letter-spacing: .12em; }
+  .site-header { height: 76px; padding: 0 20px; }
+  .brand img { width: 145px; }
+  .button-small { font-size: 9px; padding: 10px 12px; }
+  .button-small svg { display: none; }
+  
+  
+  .hero { min-height: 0; padding: 50px 20px 76px; }
+  h1 { font-size: 46px; }
+  .hero-lead { font-size: 16px; }
+  .hero-form { display: block; }
+  .mobile-cta { display: block; margin-top: 30px; }
+  .mobile-cta .button { width: 100%; }
+  .intro-video, .idea, .stages, .lessons, .audience, .faq { padding: 80px 20px; }
+  .problem, .method, .guides, .final-cta { padding: 80px 20px; }
+  .section-heading h2, .problem h2, .lessons-intro h2, .method h2, .audience h2, .final-cta h2 { font-size: 40px; }
+  .problem { grid-template-columns: 1fr; }
+  .problem-copy { padding-top: 0; }
+  .problem blockquote { padding: 70px 25px 28px; }
+  .problem blockquote > span { left: 22px; top: 10px; }
+  .contrast-grid { grid-template-columns: 1fr; gap: 0; }
+  .connector { margin: -15px auto; transform: rotate(90deg); }
+  .contrast-card { min-height: 0; }
+  .stage-grid { grid-template-columns: 1fr; }
+  .stage-grid article { min-height: 300px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .stage-top { margin-bottom: 45px; }
+  .method { gap: 55px; }
+  .method-word span { width: 40px; height: 40px; }
+  .method-grid { grid-template-columns: 1fr; }
+  .method-grid article:nth-child(odd) { border-right: 0; }
+  .method-grid article:nth-child(even) { padding-left: 0; }
+  .audience { gap: 45px; }
+  .audience-no { padding: 35px 28px; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .guide-grid article { padding: 30px 25px; }
+  .final-cta { gap: 35px; }
+  .signup-form { padding: 28px 22px; }
+  .faq summary { font-size: 17px; }
+  footer { padding: 50px 20px; grid-template-columns: 1fr; text-align: center; }
+  footer img { margin: 0 auto; }
+  .footer-meta { text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+.brand img{width:128px}
+.site-header{height:100px}
+.hero{padding-top:36px}
+.hero-copy,.hero-form{min-width:0}
+.hero-lead{margin-bottom:16px;line-height:1.5}
+.hero-lead strong{color:white}
+.watch{font-weight:bold;font-size:15px;color:var(--cyan-soft);margin:28px 0 12px}
+.video-shell{border-radius:10px}
+.join,.book h2{font:400 32px/1.12 Georgia,serif;margin:0 0 10px}
+.delivery{color:#bdcbd7;font-size:15px;line-height:1.5;margin-bottom:20px}
+#iscriviti{scroll-margin-top:20px}
+.founders-photo{min-height:0}
+.book{display:grid;grid-template-columns:190px 1fr;align-items:center;gap:clamp(28px,5vw,68px);max-width:970px;margin:0 auto;padding:60px 32px 80px;border-top:1px solid var(--line)}
+.book img{width:100%;height:auto;box-shadow:0 18px 38px #0005}
+.book h2{font-size:clamp(34px,4vw,50px)}
+.book p:not(.eyebrow){font-size:17px;line-height:1.55;color:#dbe5ed}
+.book a{display:inline-block;color:var(--cyan-soft);font-weight:bold;padding:10px 0;border-bottom:1px solid var(--cyan)}
+@media(max-width:980px){
+.hero{max-width:650px;min-height:0;padding-bottom:58px}
+.mobile-cta{display:block;margin-top:24px}
+.hero-form{width:100%;max-width:none}
+}
+@media(max-width:680px){
+.site-header{height:84px}
+.brand img{width:108px}
+.hero{padding-top:24px;grid-template-columns:minmax(0,1fr)}
+h1{font-size:clamp(37px,10.5vw,50px);line-height:1.04}
+.book{grid-template-columns:1fr;padding:44px 24px}
+.book img{width:140px}
+}
+</style>
 </head>
 <body>
-  <div class="loading"><strong>Dental Business Model</strong><span>Caricamento del percorso…</span></div>
-  <script>
-    var openAiAdsPixel = '<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4S1ZZgKenw9FSqQzh34puC",debug:true});<\/script>';
-    var metaAdsPixel = "<script defer src=\"assets/dbm-meta.js?v=20261014-1\" data-dbm-page=\"videocorso\"><\/script>";
-    Promise.all(["00","01","02","03"].map(function(n){return fetch("assets/page-"+n+".txt?v=20260903-3").then(function(r){if(!r.ok)throw new Error("Caricamento non riuscito");return r.text();});}))
-      .then(function(parts){parts[0]=parts[0].replace("</head>",openAiAdsPixel+metaAdsPixel+"</head>");document.open();document.write(parts.join(""));document.close();})
-      .catch(function(){document.body.innerHTML='<div class="loading"><strong>Riprova tra qualche istante.</strong><span>Pubblicazione in corso</span></div>';});
-  </script>
+<main><header class="site-header"><a class="brand" href="#top" aria-label="Dental Business Model, torna all’inizio"><img src="webinar/assets/dental-business-model-logo.png" alt="Dental Business Model" width="700" height="404"/></a><nav aria-label="Navigazione principale"><a href="#percorso">Il percorso</a><a href="#metodo">Il metodo</a><a href="#docenti">Chi ti guiderà</a></nav><a class="button button-small" href="#iscriviti">Accedi gratis <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a></header>
+<section class="hero" id="top"><div class="hero-glow"></div><div class="hero-copy"><p class="eyebrow"><span></span> Videocorso gratuito · 8 lezioni</p>
+<h1>Se domani non fossi in studio, <em>cosa si fermerebbe?</em></h1>
+<p class="hero-lead">Chi decide come riempire un vuoto in agenda? Chi segue un preventivo sospeso? Se la risposta è sempre «io», parti da qui.</p>
+<p class="hero-lead">In <strong>Da Studio ad Impresa</strong>, Simone Stori e Nicola Pavan ti aiutano a scegliere cosa delegare, quali numeri controllare e da dove iniziare con il tuo team.</p>
+<div class="mobile-cta"><a class="button button-primary" href="#iscriviti">Accedi gratis agli 8 video ↓</a></div>
+<p class="watch">Guarda il trailer del videocorso</p><div class="video-shell"><iframe src="https://www.youtube-nocookie.com/embed/k4VEqe8WKp0?rel=0&amp;modestbranding=1" title="Trailer del videocorso Da Studio ad Impresa" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe></div>
+</div><div class="hero-form" id="iscriviti"><h2 class="join">Ricevi gli 8 video gratuiti</h2><p class="delivery">Compila il modulo per ricevere il link via email.</p><div class="delera-form-shell delera-hero"><iframe src="https://link.delera.co/widget/form/GRCC6oLsEl1Qto8TcKXs" id="inline-GRCC6oLsEl1Qto8TcKXs-hero" data-layout="{&quot;id&quot;:&quot;INLINE&quot;}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Studio Impresa" data-height="855" data-layout-iframe-id="inline-GRCC6oLsEl1Qto8TcKXs-hero" data-form-id="GRCC6oLsEl1Qto8TcKXs" title="Iscrizione a Da Studio ad Impresa"></iframe></div></div><div class="hero-metric metric-one"><span>4</span><p>stadi di<br/>evoluzione</p></div><div class="hero-metric metric-two"><span>6</span><p>aree del metodo<br/>S.T.U.D.I.O.</p></div></section>
+
+<section class="problem"><div class="problem-title"><p class="eyebrow"><span></span> Il vero collo di bottiglia</p><h2>La clinica funziona.<br/><em>Ma il sistema regge davvero?</em></h2></div><div class="problem-copy"><p class="large">Da fuori, tutto sembra funzionare: agenda piena, pazienti, team e fatturato in crescita.</p><p>Ma più pazienti significano più decisioni. Più collaboratori, più coordinamento. Più tecnologia, più processi da integrare.</p><p>Quando ruoli, numeri e processi non crescono alla stessa velocità, tutto torna sempre nello stesso punto: <strong>sul titolare.</strong></p></div><blockquote><span>“</span>Uno studio non diventa impresa quando diventa più grande.<strong>Diventa impresa quando diventa più governabile.</strong></blockquote></section>
+
+<section class="idea section-light"><div class="section-heading centered"><p class="eyebrow dark"><span></span> Il cambio di prospettiva</p><h2>Il problema non è fare di più.<br/><em>È progettare meglio.</em></h2></div><div class="contrast-grid"><div class="contrast-card old"><span class="card-label">La reazione abituale</span><ul><li>Più marketing</li><li>Un nuovo collaboratore</li><li>Un altro software</li><li>Più ore e automazioni</li></ul></div><div class="connector"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></div><div class="contrast-card new"><span class="card-label">La priorità corretta</span><h3>Un sistema più chiaro</h3><p>Perché una nuova risorsa inserita in un sistema confuso aumenta la complessità invece di ridurla.</p><div class="mini-rule">Prima il modello. Poi gli strumenti.</div></div></div></section>
+
+<section class="stages" id="percorso"><div class="section-heading centered"><p class="eyebrow"><span></span> Una diagnosi organizzativa</p><h2>In quale stadio si trova<br/>oggi il tuo studio?</h2><p>Non tutti gli studi hanno lo stesso problema. E non tutti hanno bisogno della stessa priorità.</p></div><div class="stage-grid"><article class=""><div class="stage-top"><span class="stage-number">01</span><span class="stage-focus">Fondamenta</span></div><h3>Studio dipendente</h3><p>Tutto passa dal titolare: decisioni, pazienti, agenda, problemi, team e processi.</p><div class="stage-line"><span></span></div></article><article class=""><div class="stage-top"><span class="stage-number">02</span><span class="stage-focus">Delega</span></div><h3>Pieno ma saturo</h3><p>Lo studio lavora e fattura, ma troppe responsabilità tornano ancora su una sola persona.</p><div class="stage-line"><span></span></div></article><article class=""><div class="stage-top"><span class="stage-number">03</span><span class="stage-focus">Sistema</span></div><h3>Studio organizzato</h3><p>Ruoli, processi e numeri esistono. Ora il sistema deve diventare solido e replicabile.</p><div class="stage-line"><span></span></div></article><article class="featured"><div class="stage-top"><span class="stage-number">04</span><span class="stage-focus">Direzione</span></div><h3>Studio governabile</h3><p>Il team regge l’operatività, i numeri guidano le decisioni e il titolare può finalmente guidare.</p><div class="stage-line"><span></span></div></article></div><div class="center-cta"><a class="button button-primary" href="#iscriviti-finale">Scopri il tuo stadio <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a><p>Accesso gratuito al mini-corso “Da Studio ad Impresa”</p></div></section>
+
+<section class="lessons section-light"><div class="lessons-intro"><p class="eyebrow dark"><span></span> Il programma</p><h2>Otto video.<br/><em>Una mappa più chiara.</em></h2><p>Non altre cinquanta idee. Gli elementi per capire cosa richiede la tua attenzione e, soprattutto, cosa fare prima.</p></div><div class="lesson-list"><article><span>01</span><div><h3>Visione e ruolo del titolare</h3><p>Che studio vuoi costruire e quale deve diventare il tuo ruolo?</p></div><div class="lesson-arrow">↗</div></article><article><span>02</span><div><h3>Modello di business e posizionamento</h3><p>Perché il paziente giusto dovrebbe scegliere proprio il tuo studio?</p></div><div class="lesson-arrow">↗</div></article><article><span>03</span><div><h3>Sistema operativo dello studio</h3><p>Ruoli, responsabilità, processi e riunioni per ridurre caos e ambiguità.</p></div><div class="lesson-arrow">↗</div></article><article><span>04</span><div><h3>Numeri, KPI e marginalità</h3><p>I dati che servono davvero per smettere di decidere soltanto a sensazione.</p></div><div class="lesson-arrow">↗</div></article><article><span>05</span><div><h3>Team, leadership e cultura</h3><p>Trasformare il team da semplice esecutore a moltiplicatore di valore.</p></div><div class="lesson-arrow">↗</div></article><article><span>06</span><div><h3>Patient journey e marketing interno</h3><p>Un’esperienza coerente, dal primo contatto fino al richiamo.</p></div><div class="lesson-arrow">↗</div></article><article><span>07</span><div><h3>Prima visita e case acceptance</h3><p>Più chiarezza, fiducia, valore percepito e qualità del follow-up.</p></div><div class="lesson-arrow">↗</div></article><article><span>08</span><div><h3>AI, automazioni e roadmap 2027</h3><p>Applicare tecnologia a processi reali senza accelerare il caos.</p></div><div class="lesson-arrow">↗</div></article></div></section>
+
+<section class="method" id="metodo"><div class="method-copy"><p class="eyebrow"><span></span> Il metodo proprietario</p><h2>Un unico sistema per leggere l’intero studio.</h2><p>S.T.U.D.I.O. collega sei aree che troppo spesso vengono gestite separatamente.</p><div class="method-word" aria-label="S T U D I O"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></div></div><div class="method-grid"><article><span>S</span><div><h3>Strategia</h3><p>Visione, modello di business, posizionamento e priorità.</p></div></article><article><span>T</span><div><h3>Team</h3><p>Leadership, deleghe, responsabilità, formazione e cultura.</p></div></article><article><span>U</span><div><h3>Utenza e paziente</h3><p>Patient journey, esperienza, recensioni e follow-up.</p></div></article><article><span>D</span><div><h3>Dati</h3><p>KPI, agenda, marginalità, prime visite, igiene e richiami.</p></div></article><article><span>I</span><div><h3>Innovazione</h3><p>AI, automazioni, CRM, report e tecnologia utile.</p></div></article><article><span>O</span><div><h3>Operatività</h3><p>Ruoli, processi, protocolli, riunioni e routine.</p></div></article></div></section>
+
+<section class="audience section-light"><div class="audience-yes"><span class="section-index">PER CHI È</span><h2>Questo mini-corso<br/>è per te se…</h2><ul><li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"></path></svg></span>La complessità è aumentata più dell’organizzazione.</li><li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"></path></svg></span>Hai l’agenda piena, ma poco tempo per lavorare sul futuro.</li><li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"></path></svg></span>Hai un team, ma troppe decisioni tornano ancora da te.</li><li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"></path></svg></span>Vuoi migliorare numeri, marginalità e prima visita.</li><li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"></path></svg></span>Vuoi usare AI e automazioni con metodo.</li></ul></div><div class="audience-no"><span class="section-index">PER CHI NON È</span><h3>Non è per te se cerchi il trucchetto veloce.</h3><p>Non promette formule magiche e non ti dirà che basta pubblicare più contenuti, comprare un software o delegare tutto al team.</p><p>È pensato per titolari disposti a guardare la realtà con lucidità e iniziare a costruire un modello più solido.</p></div></section>
+
+<section class="guides" id="docenti"><div class="section-heading centered"><p class="eyebrow"><span></span> Chi ti guiderà</p><h2>Due prospettive.<br/><em>Un unico obiettivo.</em></h2></div><div class="guide-content"><div class="founders-photo"><img loading="lazy" src="webinar/assets/simone-nicola.webp" alt="Dr. Simone Stori e Nicola Pavan, fondatori di Dental Business Model" width="1100" height="796"/></div><div class="guide-grid"><article><p class="role">Odontoiatra &amp; imprenditore</p><h3>Dr. Simone Stori</h3><p>Fondatore di Microdent Dental SPA. Lavora sull’evoluzione dello studio attraverso qualità clinica, patient journey, organizzazione, tecnologia e intelligenza artificiale.</p></article><article><p class="role">Temporary manager</p><h3>Nicola Pavan</h3><p>Consulente strategico specializzato in organizzazione, numeri, processi, controllo di gestione e trasformazione dello studio in un modello sostenibile.</p></article></div></div><p class="guides-note">Insieme hanno creato Dental Business Model per unire la realtà concreta dello studio dentistico al metodo manageriale necessario per guidarlo.</p></section>
+
+<section class="final-cta" id="iscriviti-finale"><div class="final-copy"><p class="eyebrow"><span></span> Da Studio ad Impresa</p><h2>Da dove vuoi<br/><em>cominciare?</em></h2><p>Iscriviti gratis. Riceverai via email il link alle 8 lezioni. Scegli un problema del tuo studio e guarda la prima lezione con quello in mente.</p><div class="final-seal"><span>8</span><p>video<br/>gratuiti</p></div></div><div class="delera-form-shell delera-final"><iframe src="https://link.delera.co/widget/form/GRCC6oLsEl1Qto8TcKXs" id="inline-GRCC6oLsEl1Qto8TcKXs-final" data-layout="{&quot;id&quot;:&quot;INLINE&quot;}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Studio Impresa" data-height="855" data-layout-iframe-id="inline-GRCC6oLsEl1Qto8TcKXs-final" data-form-id="GRCC6oLsEl1Qto8TcKXs" title="Iscrizione a Da Studio ad Impresa"></iframe></div></section>
+<aside class="book" aria-labelledby="book-title">
+<img src="agenda-intenzionale/assets/agenda-intenzionale.jpg" loading="lazy" width="1000" height="1416" alt="Copertina di Agenda Intenzionale di Simone Stori e Nicola Pavan">
+<div><p class="eyebrow"><span></span>Dal videocorso al libro</p>
+<h2 id="book-title">Agenda Intenzionale</h2>
+<p>È lunedì mattina. Si liberano due ore in poltrona. La segreteria chiama il primo paziente disponibile o sa già a quale appuntamento dare priorità?</p>
+<p>In 15 capitoli, Simone Stori e Nicola Pavan spiegano come partire dagli obiettivi dello studio per costruire la settimana insieme al team.</p>
+<a href="agenda-intenzionale/">Scopri il libro e i 15 capitoli →</a></div></aside>
+
+<section class="faq section-light"><div class="section-heading centered"><p class="eyebrow dark"><span></span> FAQ</p><h2>Domande frequenti</h2></div><div class="faq-list"><details><summary>Il mini-corso è davvero gratuito?<span>+</span></summary><p>Sì. Puoi registrarti gratuitamente indicando nome, cognome, numero WhatsApp ed email. Non è richiesta alcuna carta di credito.</p></details><details><summary>A chi è rivolto?<span>+</span></summary><p>Principalmente a titolari e soci di studi dentistici. È utile anche a clinic manager e figure chiave coinvolte nella gestione.</p></details><details><summary>Come è organizzato il videocorso?<span>+</span></summary><p>È composto da 8 video pensati per essere seguiti progressivamente e applicati alla realtà dello studio.</p></details><details><summary>Parlerete soltanto di marketing?<span>+</span></summary><p>No. Il percorso tratta strategia, organizzazione, numeri, team, patient journey, prima visita, case acceptance, AI e automazioni.</p></details><details><summary>È adatto a uno studio che funziona già?<span>+</span></summary><p>Sì. È pensato soprattutto per studi avviati nei quali autonomia e controllo non sono cresciuti alla stessa velocità della complessità.</p></details><details><summary>Cosa succede dopo?<span>+</span></summary><p>Potrai usare gratuitamente quanto appreso o scegliere di approfondire le iniziative successive. Non esiste alcun obbligo di acquisto.</p></details></div></section>
+<footer><img src="webinar/assets/dental-business-model-logo.png" alt="Dental Business Model" width="700" height="404"/><div class="footer-message"><span>Non uno studio più grande a tutti i costi.</span><strong>Uno studio più governabile.</strong></div><div class="footer-meta"><p>Dr. Simone Stori &amp; Nicola Pavan</p><p>© 2026 Dental Business Model</p></div></footer><script src="https://link.delera.co/js/form_embed.js"></script></main>
 </body>
 </html>
-
