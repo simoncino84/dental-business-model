@@ -97,6 +97,37 @@ figure{width:min(100%,480px);margin:auto}.controls{margin-top:10px;gap:10px}
 }
 @media(max-width:380px){.actions{flex-wrap:wrap;gap:12px}.controls{font-size:9px}.label{letter-spacing:.04em}.line{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+.device,.decision,.faq{border-top:1px solid #ccc9d4}
+.angle{display:block;width:min(78%,380px);margin:40px auto 20px;transform:rotate(-12deg);filter:drop-shadow(0 26px 18px #3a216533)}
+.source{display:inline-block;font-size:14px;color:#604199;text-decoration:underline;text-underline-offset:4px;margin-top:24px}
+.points p:not(.copy),.slot p{font-size:18px;color:#514c5d}
+.points h3{margin-top:32px}
+#margine{background:radial-gradient(ellipse at 87% 20%,#322056,transparent 58%),#100e1b}
+.business{align-items:start;color:#dfdbed;font-size:18px;margin-block:30px 52px}
+.business h3{color:white}
+.calc{background:#211c32;padding:clamp(20px,4vw,70px);border:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:6vw;border-radius:24px}
+.calc h3{margin-top:0;font-size:29px}
+.calc p,.fine{font-size:15px;color:#cbc6df}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+.fields label{display:flex;flex-direction:column;justify-content:space-between;font-size:14px;min-width:0}
+input{width:100%;margin-top:8px;font:22px Arial;background:#131020;color:white;border:1px solid #776a95;border-radius:8px;padding:12px}
+input:focus{outline:2px solid var(--lilac)}
+.results{align-self:center;overflow-wrap:anywhere}
+.results strong{font:normal clamp(48px,6vw,96px)/1.2 Georgia;color:var(--lilac);letter-spacing:-.06em}
+#rate{color:white;font-size:19px}
+#stats{margin-block:28px}
+#stats div{padding:14px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#stats b{color:var(--lilac)}
+.fine{margin:22px 0;max-width:85ch}
+.paper .fine{color:#5d5866}
+.slot{padding:24px 0;border-bottom:1px solid #cecbd8}
+.slot b{font:15px monospace;color:#6743b7}
+.slot h3{margin:6px 0 10px;line-height:1.16}
+.pause{display:flex;gap:18px;align-items:center;padding:16px 0;flex-wrap:wrap}
+.pause h3{font-size:17px;font-weight:400;margin:0}
+@media(max-width:850px){.calc{grid-template-columns:100%;gap:40px}.angle{max-width:245px}.business{gap:4px}.fields{gap:12px}.fields label{font-size:13px}.results small{color:#d7cbff}}
+@media(max-width:480px){.calc{margin-inline:-10px}.slot p{font-size:17px}}
 </style>
 </head>
 <body><main>
@@ -104,14 +135,14 @@ figure{width:min(100%,480px);margin:auto}.controls{margin-top:10px;gap:10px}
 <svg id="waves" aria-hidden="true" preserveAspectRatio="none"><defs><linearGradient id="light"><stop stop-color="#8054f5" stop-opacity="0"/><stop offset=".35" stop-color="#9971ff"/><stop offset=".75" stop-color="#e7d5ff"/><stop offset="1" stop-color="#936dff"/></linearGradient></defs><g stroke="url(#light)" fill="none" stroke-width=".8"></g></svg>
 <div class="wrap">
 <header><a href="https://mastermind.dentalbusinessmodel.eu/"><img src="../webinar/assets/dental-business-model-logo.png" alt="Dental Business Model"></a>
-<nav><a href="#corso">Il corso</a><a href="#programma">Programma</a><a href="#quota">Sede e quota</a></nav>
+<nav><a href="#corso">Il corso</a><a href="#margine">Marginalità</a><a href="#programma">Programma</a><a href="#quota">Sede e quota</a></nav>
 <a class="btn" href="https://wa.me/393933677099?text=Ciao%20Nicola%2C%20mi%20interessa%20Elastodonzia%20Strategica%20del%2027%20febbraio%202027%20a%20Bologna.%20Ci%20sono%20posti%20disponibili%3F%20Come%20posso%20iscrivermi%3F">Contatta Nicola</a></header>
 <div role="region" aria-label="Presentazione">
 <div class="hero">
 <div><div class="label">Bologna &nbsp; / &nbsp; Sabato 27 febbraio 2027</div>
 <h1>Elastodonzia <em>Strategica</em></h1>
-<p class="lead">La terapia elastodontica nel paziente parodontale.</p>
-<p class="by">Corso con il Dott. Giovanni Iuorio</p>
+<p class="lead">Quando proporre il PR al paziente parodontale e come costruire un percorso ad alta marginalità.</p>
+<p class="by">Con il Dott. Giovanni Iuorio · 09:00 – 18:00</p>
 <div class="actions"><a class="btn" href="https://wa.me/393933677099?text=Ciao%20Nicola%2C%20mi%20interessa%20Elastodonzia%20Strategica%20del%2027%20febbraio%202027%20a%20Bologna.%20Ci%20sono%20posti%20disponibili%3F%20Come%20posso%20iscrivermi%3F">Contatta Nicola</a><a class="textlink" href="#programma">Programma ↓</a></div></div>
 <figure aria-label="Dispositivo AMCOP PR">
 <div class="stage">
@@ -130,28 +161,93 @@ figure{width:min(100%,480px);margin:auto}.controls{margin-top:10px;gap:10px}
 <div class="copy"><p>Alla visita di controllo il paziente ti dice che i denti davanti si sono aperti e che fatica a masticare. La parodontite è sotto controllo. Come decidi il passo successivo?</p>
 <p>Con Giovanni Iuorio esaminerai casi clinici documentati per capire quando considerare il dispositivo miofunzionale AMCOP PR e quando orientarti verso altre opzioni riabilitative.</p></div>
 </section>
-<section class="wrap cols" id="programma">
+<section class="wrap cols device">
+<div><div class="label">AMCOP PR · Il dispositivo</div>
+<h2>Due arcate.<br><em>Un solo dispositivo.</em></h2>
+<img class="angle" src="obliqua.webp" alt="Vista interna del monoblocco elastodontico PR" loading="lazy">
+<a class="source" href="https://www.amcop.it/pr.html">Consulta la scheda tecnica AMCOP</a></div>
+<div class="points">
+<p class="copy">PR significa <em>Periodontal Patient Rehabilitation</em>. È un monoblocco elastico rimovibile che accoglie entrambe le arcate. È pensato per affiancare la riabilitazione funzionale nei pazienti che hanno già raggiunto gli obiettivi della terapia parodontale.</p>
+<h3>01 &nbsp; Oltre il diastema</h3>
+<p>Il paziente vede lo spazio tra i denti. Tu devi capire anche come mastica, dove appoggia la lingua e come deglutisce. Il corso mette in relazione i segni visibili con l’esame funzionale e ti aiuta a distinguere una malocclusione preesistente da una aggravata dalla perdita di supporto.</p>
+<h3>02 &nbsp; Un progetto miofunzionale</h3>
+<p>La proposta di Iuorio è lavorare sull’equilibrio muscolare e occlusale con un unico dispositivo, valutando anche deglutizione e respirazione. L’uso prevalentemente notturno può rendere più semplice inserirlo nella routine del paziente. In aula si discutono adattamento, collaborazione e controlli.</p>
+<h3>03 &nbsp; Una scelta prima della riabilitazione</h3>
+<p>Se il paziente dovrà affrontare una riabilitazione protesica, implantare o ortodontica, che cosa conviene chiarire prima? Attraverso i casi di Iuorio vedrai quando valutare una fase miofunzionale, quali cambiamenti documentare e quando coinvolgere un altro specialista.</p>
+</div></section>
+<section class="wrap cols decision"><h2>Quando il PR <em>non basta?</em></h2><div class="copy">Una migrazione dentale non è di per sé un’indicazione al PR. Se la malattia è attiva, la priorità resta la terapia parodontale. Se occorrono movimenti dentali mirati, va valutato un percorso ortodontico. Disturbi del sonno, cefalee o acufeni richiedono un inquadramento specifico.<br><a class="source" href="https://doi.org/10.1111/jcpe.13639">Linee guida EFP sul trattamento della parodontite di stadio IV</a></div></section></div>
+<div id="margine"><section class="wrap">
+<div class="label">Dental Business Model · Economia del trattamento</div>
+<h2>Quanto vale <em>un caso PR</em><br>per il tuo studio?</h2>
+<div class="cols business"><div><h3>Il punto di partenza è il richiamo</h3><p>Un paziente che segui da anni può avere una difficoltà masticatoria che non ti ha mai segnalato. Integrare poche domande mirate nella rivalutazione ti aiuta a riconoscere un bisogno clinico tra i pazienti già in cura, senza dipendere da una nuova campagna di acquisizione.</p></div>
+<div><h3>Da dove può nascere un margine elevato</h3><p>Il PR è disponibile in misure standard. Se il caso è indicato, puoi pianificare la scelta del dispositivo, la consegna e i controlli. La quota riconosce soprattutto il lavoro clinico di diagnosi e monitoraggio. A fare la differenza sono i costi diretti e il tempo complessivo che impegni in poltrona.</p></div></div>
+<div class="calc">
+<div><h3>Fai i conti con i tuoi numeri</h3><p>Valori di fantasia per provare il calcolo. Non rappresentano il listino Micerium, tariffe consigliate o risultati medi.</p>
+<div class="fields">
+<label>Compenso per caso (€)<input type="number" min="1" step="any" value="1200"></label>
+<label>Dispositivo e materiali (€)<input type="number" step="any" min="0" value="150"></label>
+<label>Altri costi variabili (€)<input type="number" step="any" min="0" value="150"></label>
+<label>Minuti totali per caso<input type="number" min="1" value="120"></label>
+<label>Costo struttura per ora (€)<input type="number" step="any" min="0" value="100"></label>
+<label>Casi al mese<input type="number" min="1" step="1" value="3"></label></div>
+<p>Includi nei minuti visita, consegna e tutti i controlli. Inserisci eventuali compensi clinici variabili una volta sola. I dati restano sul tuo dispositivo.</p></div>
+<div class="results" aria-live="polite"><small>Margine di contribuzione per caso</small>
+<strong id="total"></strong><p id="rate"></p>
+<div id="stats"></div><p id="extra"></p></div></div>
+<noscript>Per usare il simulatore attiva JavaScript. Il margine di contribuzione si calcola sottraendo dal compenso i materiali e gli altri costi variabili.</noscript>
+<p class="fine">Il margine di contribuzione copre i costi fissi e concorre al risultato dello studio. La stima dopo il costo della struttura non equivale all’utile netto. L’indicazione clinica viene sempre prima del calcolo economico.</p>
+<a class="btn" href="https://wa.me/393933677099?text=Ciao%20Nicola%2C%20mi%20interessa%20Elastodonzia%20Strategica%20del%2027%20febbraio%202027%20a%20Bologna.%20Ci%20sono%20posti%20disponibili%3F%20Come%20posso%20iscrivermi%3F">Contatta Nicola</a>
+</section></div>
+<div class="paper"><section class="wrap cols" id="programma">
 <div class="teacher"><div class="label">Il programma</div><h2>In aula con<br>Giovanni <em>Iuorio</em></h2>
 <p class="desc">Circa il 90% della giornata è dedicato alla clinica con il Dott. Iuorio, dalla valutazione iniziale ai controlli nel tempo.</p>
-<div class="portrait"><img src="iuorio.webp" loading="lazy" alt="Dott. Giovanni Iuorio" width="281" height="274" style="height:auto"></div></div>
+<div class="portrait"><img src="iuorio.webp" alt="Dott. Giovanni Iuorio" width="281" height="274" style="height:auto"></div></div>
 <div>
-<details open><summary data-n="01">Dopo la terapia parodontale</summary><p>Un breve richiamo alla stabilità parodontale. Come leggere migrazioni dentali, sventagliamento degli incisivi e apertura di diastemi alla luce della storia occlusale del paziente.</p></details>
-<details><summary data-n="02">Le domande da fare in visita</summary><p>Come impostare il questionario anamnestico su masticazione, sonno e sintomi del distretto testa-collo. Quali elementi approfondire e quando chiedere una valutazione specialistica.</p></details>
-<details><summary data-n="03">Masticazione, deglutizione e respiro</summary><p>Dall’esame dei contatti occlusali e dei muscoli masticatori all’osservazione della lingua a riposo e durante la deglutizione. Come riconoscere una respirazione orale o mista.</p></details>
-<details open><summary data-n="04">AMCOP PR e le cinque indicazioni</summary><p>Giovanni Iuorio presenta il dispositivo PR (Periodontal Patient Rehabilitation) attraverso cinque indicazioni cliniche. Per ciascun caso discute i criteri di selezione, gli obiettivi e i limiti del trattamento.</p></details>
-<details><summary data-n="05">Il protocollo e i controlli</summary><p>Come spiegare l’uso prevalentemente notturno, verificare l’aderenza e confrontare la documentazione nel tempo. Dove inserire la fase miofunzionale in un piano ortodontico, protesico o implantare.</p></details>
-<div class="end"><div class="label">Sessione finale · Dental Business Model</div>
-<h3>Nicola Pavan · Gestione</h3><p class="desc">Come organizzare il passaggio dalla visita ai richiami, definendo i compiti del team e i tempi dei controlli.</p>
-<h3>Simone Stori · AI e marketing</h3><p class="desc">Come usare l’intelligenza artificiale per preparare materiali informativi che spieghino al paziente obiettivi, alternative e limiti della terapia, con revisione finale del clinico.</p></div>
+<div class="label">09:00 – 17:15 · Dott. Giovanni Iuorio</div><article class="slot "><b>09:00 – 09:30</b><h3>Prima di prescrivere</h3><p>Stabilità parodontale, terapia di supporto e criteri per passare alla valutazione funzionale. Quali informazioni recuperare dalla cartella prima di rivedere il paziente.</p></article>
+<article class="slot "><b>09:30 – 10:15</b><h3>Leggere la malocclusione</h3><p>Migrazioni, estrusioni, diastemi e sventagliamento. Confronto tra fotografie iniziali e rivalutazione. Come distinguere i segni preesistenti dalle modifiche comparse nel tempo.</p></article>
+<article class="slot "><b>10:15 – 10:45</b><h3>L’anamnesi che fa emergere il problema</h3><p>Domande su affaticamento durante i pasti, cambiamenti nel modo di chiudere i denti, sonno e sintomi testa-collo. Come approfondire un sintomo senza attribuirgli automaticamente un’origine occlusale.</p></article>
+<article class="slot pause"><b>10:45 – 11:00</b><h3>Coffee break</h3><p></p></article>
+<article class="slot "><b>11:00 – 12:00</b><h3>Tre funzioni da osservare</h3><p>Esame dei contatti occlusali e della muscolatura masticatoria. Postura linguale a riposo, deglutizione atipica e respirazione orale o mista. Quando completare l’esame con una valutazione interdisciplinare.</p></article>
+<article class="slot "><b>12:00 – 13:00</b><h3>Anatomia del PR e scelta della misura</h3><p>Struttura del monoblocco, rapporto fra le arcate e obiettivi miofunzionali. Come scegliere la misura, controllare l’adattamento e spiegare al paziente modalità d’uso e limiti.</p></article>
+<article class="slot pause"><b>13:00 – 14:00</b><h3>Pranzo incluso</h3><p></p></article>
+<article class="slot "><b>14:00 – 15:30</b><h3>Cinque indicazioni, casi a confronto</h3><p>Iuorio illustra le cinque indicazioni attraverso casi documentati. Per ogni caso si ricostruiscono il problema iniziale, il motivo della scelta del PR, le alternative e i risultati osservati ai controlli.</p></article>
+<article class="slot pause"><b>15:30 – 15:45</b><h3>Coffee break</h3><p></p></article>
+<article class="slot "><b>15:45 – 16:30</b><h3>Dalla consegna alla rivalutazione</h3><p>Come concordare gli obiettivi, registrare l’uso effettivo e riconoscere le difficoltà di adattamento. Cosa confrontare nel tempo per decidere se proseguire o rivedere il piano.</p></article>
+<article class="slot "><b>16:30 – 17:15</b><h3>Il PR nel piano interdisciplinare</h3><p>Discussione dei casi in terapia di supporto e di quelli candidati a ortodonzia, protesi o implantologia. Sequenza delle cure e spazio per le domande cliniche a Giovanni Iuorio.</p></article>
+<div class="label end">17:15 – 18:00 · Dental Business Model</div><article class="slot "><b>17:15 – 17:35</b><h3>Nicola Pavan · Gestione e marginalità</h3><p>Dal richiamo alla visita dedicata. Compiti del team, tempi in agenda, costo del dispositivo e compensi. Calcolo del margine per caso e per ora di poltrona, anche se serve un controllo in più.</p></article>
+<article class="slot "><b>17:35 – 18:00</b><h3>Simone Stori · AI e marketing</h3><p>Come trasformare un quesito frequente in un contenuto educativo con l’AI e preparare una spiegazione del percorso per il paziente. Esempio con dati fittizi, revisione clinica del messaggio e domande finali.</p></article>
+<p class="fine">Fine lavori alle 18:00. Gli orari delle singole sessioni sono indicativi.</p></div></section>
+<section class="wrap cols faq"><h2>Prima di <em>iscriverti</em></h2><div>
+<details open><summary data-n="01">A chi è rivolta la giornata?</summary><p>Agli odontoiatri che seguono pazienti parodontali in mantenimento e a chi pianifica riabilitazioni complesse. Per i titolari, la parte finale approfondisce anche l’organizzazione in studio.</p></details>
+<details><summary data-n="02">Cosa potrò applicare al rientro?</summary><p>Potrai rivedere le domande che fai durante il richiamo, definire quali pazienti approfondire in visita e calcolare il costo dell’intero percorso, dalla valutazione all’ultimo controllo.</p></details>
+<details><summary data-n="03">Come si prenota il posto?</summary><p>Contatta Nicola su WhatsApp. Ti confermerà la disponibilità tra i 30 posti e ti indicherà come completare l’iscrizione. Il messaggio da solo non comporta alcun addebito e non riserva il posto.</p></details>
 </div></section></div>
 <div id="quota"><section class="wrap cols">
 <div><div class="label">Bologna · 30 posti</div><h2>Sabato<br><em>27 febbraio 2027</em></h2>
-<p>Best Western Plus Tower Hotel Bologna<br><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Best+Western+Plus+Tower+Hotel+Bologna">Apri la mappa</a></p></div>
+<p>Ore 09:00 – 18:00<br>Best Western Plus Tower Hotel Bologna<br><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Best+Western+Plus+Tower+Hotel+Bologna">Apri la mappa</a></p></div>
 <div><div class="price">497 € <span>+ IVA</span></div><p>Per partecipante, con pranzo e coffee break inclusi.</p>
 <p style="margin-top:22px">Scrivi a Nicola Pavan su WhatsApp per verificare la disponibilità e ricevere le istruzioni per iscriverti.</p>
 <a class="btn" href="https://wa.me/393933677099?text=Ciao%20Nicola%2C%20mi%20interessa%20Elastodonzia%20Strategica%20del%2027%20febbraio%202027%20a%20Bologna.%20Ci%20sono%20posti%20disponibili%3F%20Come%20posso%20iscrivermi%3F">Contatta Nicola</a></div></section></div>
 </main><footer class="wrap"><span>© Dental Business Model · Simone Stori</span><span>Corso sponsorizzato da <strong>Micerium</strong></span><span><a href="https://www.dentalbusinessmodel.eu/Privacy">Privacy</a> · <a href="https://www.dentalbusinessmodel.eu/Cookie">Cookie</a></span></footer>
 <script>
+const inputs=[...document.querySelectorAll('.fields input')];
+const eur=v=>v.toLocaleString('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:2,minimumFractionDigits:0});
+function calculate(){
+ const [fee,device,other,minutes,cost,cases]=inputs.map(i=>i.valueAsNumber);
+ const valid=inputs.every(i=>Number.isFinite(i.valueAsNumber)&&i.validity.valid);
+ const margin=fee-device-other, hourly=margin*60/minutes, residual=margin-cost*minutes/60;
+ const show=(id,v)=>document.getElementById(id).textContent=v;
+ show('total',valid?eur(margin):'—');
+ show('rate',valid?(100*margin/fee).toLocaleString('it-IT',{maximumFractionDigits:1})+'% del compenso':'Completa i campi con valori validi.');
+ const stats=document.getElementById('stats');stats.replaceChildren();
+ if(!valid){show('extra','');return}
+ for(const [text,value] of [['Margine per ora di poltrona',hourly],['Costo struttura per caso',cost*minutes/60],['Residuo per caso',residual],['Residuo mensile a regime',residual*cases]]){
+ const row=document.createElement('div'),num=document.createElement('b');
+ num.textContent=eur(value);row.append(text,num);stats.append(row);
+ }
+ show('extra','Con un controllo aggiuntivo di 30 minuti a compenso e costi variabili invariati, il margine orario passa a '+eur(margin*60/(minutes+30))+' e il residuo per caso a '+eur(residual-cost/2)+'.');
+}
+inputs.forEach(i=>i.addEventListener('input',calculate));calculate();
 const views=['Frontale','Obliqua','Laterale'], pictures=document.querySelectorAll('.stage img'), stage=document.querySelector('.stage'), motion=matchMedia('(prefers-reduced-motion: reduce)');
 let current=0;
 function selectView(step){
